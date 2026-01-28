@@ -1,0 +1,30 @@
+body {
+  background: linear-gradient(to right, #141e30, #243b55);
+  font-family: Georgia, serif;
+  }
+  
+  
+  .app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  }
+  
+  
+  .poetry-card {
+  max-width: 600px;
+  border-radius: 16px;
+  }
+  
+  
+  .poetry-line {
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  }
+
+  input {
+    border-radius: 20px;
+    padding: 10px 15px;
+    }

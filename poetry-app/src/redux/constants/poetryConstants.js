@@ -1,0 +1,12 @@
+// Regular poem actions
+export const FETCH_POEM_REQUEST = 'FETCH_POEM_REQUEST';
+export const FETCH_POEM_SUCCESS = 'FETCH_POEM_SUCCESS';
+export const FETCH_POEM_FAIL = 'FETCH_POEM_FAIL';
+
+// Random poem actions
+export const FETCH_RANDOM_POEM_REQUEST = 'FETCH_RANDOM_POEM_REQUEST';
+export const FETCH_RANDOM_POEM_SUCCESS = 'FETCH_RANDOM_POEM_SUCCESS';
+export const FETCH_RANDOM_POEM_FAIL = 'FETCH_RANDOM_POEM_FAIL';
+
+// Common actions
+export const RESET_POEM = 'RESET_POEM';
